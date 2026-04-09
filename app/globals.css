@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background font-body text-foreground antialiased;
+    background-image:
+      radial-gradient(circle at 20% 50%, rgba(245, 228, 0, 0.06), transparent 50%),
+      radial-gradient(circle at 80% -20%, rgba(245, 228, 0, 0.03), transparent 50%);
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-display tracking-wide;
+  }
+}
+
+@layer components {
+  .steam-cloud {
+    position: absolute;
+    inset: auto;
+    height: 9rem;
+    width: 9rem;
+    border-radius: 9999px;
+    background: radial-gradient(circle, rgba(245, 228, 0, 0.15), transparent 70%);
+    filter: blur(8px);
+    opacity: 0.4;
+    animation: steam 4s ease-in-out infinite;
+    pointer-events: none;
+  }
+
+  .section-shell {
+    @apply rounded-[2rem] border border-primary/20 bg-card shadow-lg shadow-primary/10 backdrop-blur;
+  }
+
+  .glass-card {
+    @apply rounded-[1.5rem] border border-primary/10 bg-card/80 backdrop-blur;
+  }
+
+  .premium-glow {
+    @apply relative after:absolute after:inset-0 after:rounded-[inherit] after:bg-gradient-to-br after:from-yellow-400/10 after:to-transparent after:pointer-events-none;
+  }
+
+  .yellow-accent-glow {
+    @apply relative shadow-lg shadow-yellow-400/20;
+  }
+}

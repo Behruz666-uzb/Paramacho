@@ -1,0 +1,11 @@
+<svg width="800" height="600" viewBox="0 0 800 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="600" rx="36" fill="#FFF7ED"/>
+  <circle cx="670" cy="110" r="75" fill="#FDE68A"/>
+  <circle cx="150" cy="480" r="95" fill="#FED7AA"/>
+  <ellipse cx="400" cy="430" rx="220" ry="86" fill="#FDBA74" fill-opacity="0.35"/>
+  <path d="M206 374C206 295.576 269.576 232 348 232H452C530.424 232 594 295.576 594 374C594 411.555 563.555 442 526 442H274C236.445 442 206 411.555 206 374Z" fill="#F59E0B"/>
+  <path d="M232 365C232 302.592 282.592 252 345 252H455C517.408 252 568 302.592 568 365C568 389.301 548.301 409 524 409H276C251.699 409 232 389.301 232 365Z" fill="#FB923C"/>
+  <path d="M306 320C306 307.85 315.85 298 328 298H470C482.15 298 492 307.85 492 320V335C492 347.15 482.15 357 470 357H328C315.85 357 306 347.15 306 335V320Z" fill="#FEF08A"/>
+  <path d="M336 357C355 387 373 401 395 401C427 401 446 376 465 337" stroke="#FACC15" stroke-width="12" stroke-linecap="round"/>
+  <path d="M612 146C612 146 598 124 612 106C626 88 621 69 621 69" stroke="#E7E5E4" stroke-width="14" stroke-linecap="round" opacity="0.85"/>
+</svg>

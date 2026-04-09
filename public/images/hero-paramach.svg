@@ -1,0 +1,19 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="900" rx="48" fill="#FFF7ED"/>
+  <circle cx="210" cy="190" r="120" fill="#FED7AA"/>
+  <circle cx="980" cy="700" r="160" fill="#FDBA74" fill-opacity="0.45"/>
+  <circle cx="900" cy="170" r="70" fill="#DCFCE7"/>
+  <ellipse cx="602" cy="610" rx="330" ry="130" fill="#FDBA74" fill-opacity="0.35"/>
+  <path d="M376 572C376 468.208 460.208 384 564 384H636C739.792 384 824 468.208 824 572C824 619.345 785.345 658 738 658H462C414.655 658 376 619.345 376 572Z" fill="#F59E0B"/>
+  <path d="M404 563C404 478.857 472.857 410 557 410H643C727.143 410 796 478.857 796 563C796 597.794 767.794 626 733 626H467C432.206 626 404 597.794 404 563Z" fill="#FB923C"/>
+  <path d="M462 420H738C767.823 420 792 444.177 792 474V488C792 517.823 767.823 542 738 542H462C432.177 542 408 517.823 408 488V474C408 444.177 432.177 420 462 420Z" fill="#FDE68A"/>
+  <path d="M532 490C551.882 465.323 588.118 465.323 608 490V490C627.882 514.677 664.118 514.677 684 490V490C703.882 465.323 740.118 465.323 760 490" stroke="#B45309" stroke-width="16" stroke-linecap="round"/>
+  <path d="M548 350C548 314.654 576.654 286 612 286C647.346 286 676 314.654 676 350V370H548V350Z" fill="#F97316"/>
+  <path d="M574 313C574 294.775 588.775 280 607 280V280C625.225 280 640 294.775 640 313V334H574V313Z" fill="#FDBA74"/>
+  <path d="M462 626H734L708 692C699.348 713.967 678.121 728.4 654.512 728.4H543.842C520.04 728.4 498.682 713.746 490.182 691.552L462 626Z" fill="#7C2D12"/>
+  <path d="M278 188C278 188 259 158 278 132C297 106 289 78 289 78" stroke="#E7E5E4" stroke-width="18" stroke-linecap="round" opacity="0.75"/>
+  <path d="M916 272C916 272 897 242 916 216C935 190 927 162 927 162" stroke="#E7E5E4" stroke-width="18" stroke-linecap="round" opacity="0.75"/>
+  <path d="M792 248C792 248 776 225 792 206C808 187 801 164 801 164" stroke="#E7E5E4" stroke-width="14" stroke-linecap="round" opacity="0.75"/>
+  <text x="110" y="770" fill="#7C2D12" font-family="Arial, sans-serif" font-size="72" font-weight="700">PARAMACHO</text>
+  <text x="112" y="824" fill="#B45309" font-family="Arial, sans-serif" font-size="34">O‘zbekistonda yagona ta‘mga ega paramach!</text>
+</svg>
